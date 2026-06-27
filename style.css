@@ -1,0 +1,1 @@
+.st{position:fixed;pointer-events:none;animation:f 3s forwards;font-size:32px}.bubble{background:white;padding:4px 8px;border-radius:12px;border:1px solid #ccc}@keyframes f{to{transform:translateY(-180px);opacity:0}}

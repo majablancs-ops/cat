@@ -1,0 +1,1 @@
+document.addEventListener('click',e=>{let c=document.createElement('div');c.className='st';c.style.left=e.clientX+'px';c.style.top=e.clientY+'px';c.innerHTML='🐱<div class="bubble">I LOVE YOU! &lt;3</div>';document.body.appendChild(c);setTimeout(()=>c.remove(),3000)});
